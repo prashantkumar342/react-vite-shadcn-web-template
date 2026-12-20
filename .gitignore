@@ -1,3 +1,4 @@
+.vscode/
 # Dependencies
 node_modules/
 
@@ -28,4 +29,3 @@ coverage/
 # Local env files are intentionally NOT ignored
 # .env
 # .env.*
-config.bat
